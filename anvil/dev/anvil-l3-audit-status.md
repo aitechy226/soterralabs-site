@@ -1,5 +1,19 @@
 # Anvil Layer 3 Audit — Deferred Status
 
+## Attempt 12 — 2026-12-01 (UTC)
+
+URL checked: `https://soterralabs.ai/anvil/pricing`
+
+**Observation:** DNS resolution failed — `getaddrinfo ENOTFOUND soterralabs.ai`. Network block persists (attempt 12).
+
+**L3 test status:** Re-verified all 6 Layer 3 archetypes against current HEAD — 6/6 green (0.54s). Full suite (excluding pre-existing collection error): 448 passed, 7 pre-existing failures (unchanged from main baseline of 442+7). The L3 file adds 6 passes and zero regressions.
+
+**PR #1 (`anvil-l3-visual-audit`) remains open and awaiting Sri's merge.**
+
+**Recommended action for Sri:** Merge PR #1 to land the Layer 3 tests on main. To enable future deploy-gate checks, add `soterralabs.ai` to the allowed network domains in the cloud session's environment configuration (https://code.claude.com/docs/en/claude-code-on-the-web).
+
+---
+
 ## Attempt 11 — 2026-11-29 (UTC)
 
 URL checked: `https://soterralabs.ai/anvil/pricing`
