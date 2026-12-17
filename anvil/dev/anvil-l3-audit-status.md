@@ -1,5 +1,16 @@
 # Anvil Layer 3 Audit — Deferred Status
 
+## Attempt 18 — 2026-12-17 (UTC)
+
+URL checked: `https://soterralabs.ai/anvil/pricing`
+
+**Observation:** DNS resolution failed — `getaddrinfo ENOTFOUND soterralabs.ai`. Network block persists (attempt 18).
+
+**L3 test status:** Re-verified 6/6 L3 archetypes green (0.45s). Full suite (excluding pre-existing collection error in test_render_site_content.py): 448 passed, 7 pre-existing failures identical to prior attempts (zero regressions). PR #1 (`anvil-l3-visual-audit`) remains open and awaiting Sri's merge.
+
+---
+
+
 ## Attempt 17 — 2026-12-13 (UTC)
 
 URL checked: `https://soterralabs.ai/anvil/pricing`
