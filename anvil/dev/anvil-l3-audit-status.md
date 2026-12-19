@@ -36,3 +36,23 @@ is not allowed.
    confirmed by other means (e.g., a CI/CD webhook).
 
 L3 audit deferred — re-arm /schedule for the next attempt.
+
+
+---
+
+# Anvil L3 audit status — 2026-12-19 (UTC)
+
+## Blocker
+Deploy-state gate could not be evaluated. WebFetch https://soterralabs.ai/anvil/pricing failed:
+`getaddrinfo ENOTFOUND soterralabs.ai` — the host is outside this session's allowed network domains (or does not resolve).
+
+## Observed
+- HTTP status: none (DNS failure)
+- `<h1>Cloud GPU Pricing</h1>`: unknown
+- populated `table.pricing-table`: unknown
+
+## Tried
+- One WebFetch of the pricing URL. Not retried, per the environment guidance.
+
+## Suggested next step
+Allow soterralabs.ai in the environment's network settings, then re-arm /schedule. Step 2 was not started.
