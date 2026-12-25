@@ -12,3 +12,8 @@ Neither the `<h1>Cloud GPU Pricing</h1>` marker nor the populated `pricing-table
 
 ## Suggested next step
 Allow soterralabs.ai in the routine's environment network settings, then re-arm /schedule.
+
+## 2026-12-25 update
+Same blocker again: WebFetch of https://soterralabs.ai/anvil/pricing fails with `getaddrinfo ENOTFOUND soterralabs.ai`
+(host not in the session's allowed network domains). Deploy gate still unevaluated; Step 2 not started.
+Next step: allow soterralabs.ai in the environment network settings, then re-arm /schedule.
