@@ -17,3 +17,8 @@ Allow soterralabs.ai in the routine's environment network settings, then re-arm 
 Same blocker again: WebFetch of https://soterralabs.ai/anvil/pricing fails with `getaddrinfo ENOTFOUND soterralabs.ai`
 (host not in the session's allowed network domains). Deploy gate still unevaluated; Step 2 not started.
 Next step: allow soterralabs.ai in the environment network settings, then re-arm /schedule.
+
+---
+## Attempt 2026-12-27 (UTC)
+Same blocker: curl -> proxy 403 (host not allowed); WebFetch -> ENOTFOUND soterralabs.ai. Gate unevaluable; Step 2 not run.
+Next step: allow soterralabs.ai in the routine environment's network settings, then re-arm.
